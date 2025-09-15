@@ -6,8 +6,40 @@
 	<dict>
 		<key>DaysMatter.xcscheme_^#shared#^_</key>
 		<dict>
+			<key>isShown</key>
+			<true/>
 			<key>orderHint</key>
 			<integer>0</integer>
+		</dict>
+		<key>DaysMatterWidgetExtension.xcscheme_^#shared#^_</key>
+		<dict>
+			<key>isShown</key>
+			<true/>
+			<key>orderHint</key>
+			<integer>1</integer>
+		</dict>
+	</dict>
+	<key>SuppressBuildableAutocreation</key>
+	<dict>
+		<key>8506D8B52E77DD0D00548F60</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>8522D6B42E770E760005C10F</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>8522D6C62E770E770005C10F</key>
+		<dict>
+			<key>primary</key>
+			<true/>
+		</dict>
+		<key>8522D6D02E770E770005C10F</key>
+		<dict>
+			<key>primary</key>
+			<true/>
 		</dict>
 	</dict>
 </dict>

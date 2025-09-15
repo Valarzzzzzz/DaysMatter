@@ -9,12 +9,23 @@ import SwiftUI
 
 @main
 struct DaysMatterApp: App {
-    let persistenceController = PersistenceController.shared
+    @StateObject private var themeManager = ThemeManager.shared
+    @StateObject private var languageManager = LanguageManager.shared
+
+    init() {
+        NotificationManager.shared.setupNotificationCategories()
+    }
 
     var body: some Scene {
         WindowGroup {
             ContentView()
-                .environment(\.managedObjectContext, persistenceController.container.viewContext)
+                .environmentObject(themeManager)
+                .environmentObject(languageManager)
+                .environment(\.languageManager, languageManager)
+                .preferredColorScheme(themeManager.currentTheme.colorScheme)
+                .task {
+                    _ = await NotificationManager.shared.requestPermission()
+                }
         }
     }
 }

@@ -1,0 +1,153 @@
+/*
+  Localizable.strings
+  DaysMatter
+
+  Created by 周嵩 on 2025/9/14.
+*/
+
+// MARK: - General
+"app.name" = "倒数日";
+"ok" = "确定";
+"cancel" = "取消";
+"save" = "保存";
+"edit" = "编辑";
+"delete" = "删除";
+"create" = "创建";
+"close" = "关闭";
+"back" = "返回";
+"done" = "完成";
+"search" = "搜索";
+
+// MARK: - Navigation
+"settings" = "设置";
+"about" = "关于";
+
+// MARK: - Main View
+"main.title" = "倒数日";
+"main.search.placeholder" = "搜索事件...";
+"main.empty.title" = "还没有任何事件";
+"main.empty.subtitle" = "点击右上角的 + 按钮添加你的第一个重要日子";
+"main.empty.button" = "添加事件";
+
+// MARK: - Event Sections
+"section.today" = "今天";
+"section.upcoming" = "即将到来";
+"section.past" = "已过去";
+"section.completed" = "已完成";
+
+// MARK: - Event Details
+"event.days.today" = "今天";
+"event.days.remaining" = "还有%d天";
+"event.days.past" = "已过去%d天";
+"event.completed" = "已完成";
+"event.mark.completed" = "标记为完成";
+"event.mark.incomplete" = "标记为未完成";
+"event.complete" = "完成";
+"event.incomplete" = "未完成";
+
+// MARK: - Add/Edit Event
+"add.event.title" = "添加事件";
+"edit.event.title" = "编辑事件";
+"event.form.title" = "事件标题";
+"event.form.title.placeholder" = "输入事件名称";
+"event.form.date" = "目标日期";
+"event.form.date.select" = "轻触选择";
+"event.form.category" = "分类";
+"event.form.notes" = "备注";
+"event.form.notes.optional" = "备注（可选）";
+"event.form.notes.placeholder" = "添加一些备注信息";
+"event.form.reminder" = "提醒设置";
+"event.form.reminder.enable" = "启用提醒通知";
+"event.form.reminder.time" = "提醒时间";
+
+// MARK: - Event Detail
+"detail.title" = "事件详情";
+"detail.date.info" = "日期信息";
+"detail.target.date" = "目标日期";
+"detail.created.date" = "创建时间";
+"detail.countdown" = "倒计时";
+"detail.today" = "就是今天";
+"detail.past" = "已过去";
+"detail.notes" = "备注";
+"detail.reminder.settings" = "提醒设置";
+"detail.reminder.status" = "提醒状态";
+"detail.reminder.enabled" = "已启用";
+"detail.reminder.disabled" = "已关闭";
+"detail.reminder.time" = "提醒时间";
+"detail.delete.confirm.title" = "确认删除";
+"detail.delete.confirm.message" = "确定要删除这个事件吗？此操作无法撤销。";
+
+// MARK: - Categories
+"category.personal" = "个人";
+"category.work" = "工作";
+"category.study" = "学习";
+"category.holiday" = "节日";
+"category.health" = "健康";
+"category.family" = "家庭";
+"category.travel" = "旅行";
+"category.other" = "其他";
+
+// MARK: - Reminder Times
+"reminder.same.day" = "当天";
+"reminder.1.day" = "提前1天";
+"reminder.3.days" = "提前3天";
+"reminder.7.days" = "提前7天";
+"reminder.30.days" = "提前30天";
+
+// MARK: - Settings
+"settings.appearance" = "外观设置";
+"settings.language" = "语言设置";
+"settings.notifications" = "通知设置";
+"settings.data" = "数据管理";
+"settings.about" = "关于";
+
+// MARK: - Theme
+"theme.system" = "跟随系统";
+"theme.light" = "浅色模式";
+"theme.dark" = "深色模式";
+
+// MARK: - Notifications
+"notification.permission" = "通知权限";
+"notification.status.authorized" = "已授权";
+"notification.status.denied" = "已拒绝";
+"notification.status.not.determined" = "未设置";
+"notification.request" = "请求通知权限";
+"notification.pending.list" = "待发送通知";
+"notification.pending.empty" = "没有待发送的通知";
+
+// MARK: - Data Management
+"data.statistics" = "数据统计";
+"data.total.events" = "总事件数";
+"data.completed.events" = "已完成事件";
+"data.active.events" = "进行中事件";
+"data.operations" = "数据操作";
+"data.delete.all" = "删除所有数据";
+"data.delete.confirm.title" = "确认删除所有数据";
+"data.delete.confirm.message" = "此操作将永久删除所有事件数据，无法恢复。确定要继续吗？";
+
+// MARK: - About
+"about.version" = "版本";
+"about.build" = "Build";
+"about.features" = "功能特色";
+"about.feature.management" = "事件管理";
+"about.feature.management.desc" = "添加、编辑、删除重要日子";
+"about.feature.reminder" = "智能提醒";
+"about.feature.reminder.desc" = "自定义提醒时间，不错过重要时刻";
+"about.feature.category" = "分类管理";
+"about.feature.category.desc" = "多种分类，让事件井井有条";
+"about.feature.search" = "快速搜索";
+"about.feature.search.desc" = "快速找到你要查找的事件";
+"about.compatibility" = "适配 iOS 15+";
+"about.copyright" = "© 2025 DaysMatter";
+"about.description" = "记录你的重要时刻";
+
+// MARK: - Language
+"language.system" = "跟随系统";
+"language.restart.title" = "语言更改";
+"language.restart.message" = "语言设置已更改，重启应用后生效。";
+
+// MARK: - Widget
+"widget.title" = "倒数日";
+"widget.description" = "在桌面上查看你的重要日子倒计时";
+"widget.no.events" = "暂无事件";
+"widget.add.events" = "在应用中添加你的重要日子";

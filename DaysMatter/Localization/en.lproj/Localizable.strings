@@ -1,0 +1,153 @@
+/*
+  Localizable.strings
+  DaysMatter
+
+  Created by 周嵩 on 2025/9/14.
+*/
+
+// MARK: - General
+"app.name" = "Days Matter";
+"ok" = "OK";
+"cancel" = "Cancel";
+"save" = "Save";
+"edit" = "Edit";
+"delete" = "Delete";
+"create" = "Create";
+"close" = "Close";
+"back" = "Back";
+"done" = "Done";
+"search" = "Search";
+
+// MARK: - Navigation
+"settings" = "Settings";
+"about" = "About";
+
+// MARK: - Main View
+"main.title" = "Days Matter";
+"main.search.placeholder" = "Search events...";
+"main.empty.title" = "No events yet";
+"main.empty.subtitle" = "Tap the + button to add your first important day";
+"main.empty.button" = "Add Event";
+
+// MARK: - Event Sections
+"section.today" = "Today";
+"section.upcoming" = "Upcoming";
+"section.past" = "Past";
+"section.completed" = "Completed";
+
+// MARK: - Event Details
+"event.days.today" = "Today";
+"event.days.remaining" = "%d days left";
+"event.days.past" = "%d days ago";
+"event.completed" = "Completed";
+"event.mark.completed" = "Mark as Completed";
+"event.mark.incomplete" = "Mark as Incomplete";
+"event.complete" = "Complete";
+"event.incomplete" = "Incomplete";
+
+// MARK: - Add/Edit Event
+"add.event.title" = "Add Event";
+"edit.event.title" = "Edit Event";
+"event.form.title" = "Event Title";
+"event.form.title.placeholder" = "Enter event name";
+"event.form.date" = "Target Date";
+"event.form.date.select" = "Tap to select";
+"event.form.category" = "Category";
+"event.form.notes" = "Notes";
+"event.form.notes.optional" = "Notes (Optional)";
+"event.form.notes.placeholder" = "Add some notes";
+"event.form.reminder" = "Reminder Settings";
+"event.form.reminder.enable" = "Enable Reminder";
+"event.form.reminder.time" = "Reminder Time";
+
+// MARK: - Event Detail
+"detail.title" = "Event Details";
+"detail.date.info" = "Date Information";
+"detail.target.date" = "Target Date";
+"detail.created.date" = "Created";
+"detail.countdown" = "Countdown";
+"detail.today" = "Today";
+"detail.past" = "Past";
+"detail.notes" = "Notes";
+"detail.reminder.settings" = "Reminder Settings";
+"detail.reminder.status" = "Reminder Status";
+"detail.reminder.enabled" = "Enabled";
+"detail.reminder.disabled" = "Disabled";
+"detail.reminder.time" = "Reminder Time";
+"detail.delete.confirm.title" = "Confirm Delete";
+"detail.delete.confirm.message" = "Are you sure you want to delete this event? This action cannot be undone.";
+
+// MARK: - Categories
+"category.personal" = "Personal";
+"category.work" = "Work";
+"category.study" = "Study";
+"category.holiday" = "Holiday";
+"category.health" = "Health";
+"category.family" = "Family";
+"category.travel" = "Travel";
+"category.other" = "Other";
+
+// MARK: - Reminder Times
+"reminder.same.day" = "Same day";
+"reminder.1.day" = "1 day before";
+"reminder.3.days" = "3 days before";
+"reminder.7.days" = "1 week before";
+"reminder.30.days" = "1 month before";
+
+// MARK: - Settings
+"settings.appearance" = "Appearance";
+"settings.language" = "Language";
+"settings.notifications" = "Notifications";
+"settings.data" = "Data Management";
+"settings.about" = "About";
+
+// MARK: - Theme
+"theme.system" = "System";
+"theme.light" = "Light";
+"theme.dark" = "Dark";
+
+// MARK: - Notifications
+"notification.permission" = "Notification Permission";
+"notification.status.authorized" = "Authorized";
+"notification.status.denied" = "Denied";
+"notification.status.not.determined" = "Not Set";
+"notification.request" = "Request Notification Permission";
+"notification.pending.list" = "Pending Notifications";
+"notification.pending.empty" = "No pending notifications";
+
+// MARK: - Data Management
+"data.statistics" = "Data Statistics";
+"data.total.events" = "Total Events";
+"data.completed.events" = "Completed Events";
+"data.active.events" = "Active Events";
+"data.operations" = "Data Operations";
+"data.delete.all" = "Delete All Data";
+"data.delete.confirm.title" = "Confirm Delete All Data";
+"data.delete.confirm.message" = "This will permanently delete all event data and cannot be recovered. Are you sure you want to continue?";
+
+// MARK: - About
+"about.version" = "Version";
+"about.build" = "Build";
+"about.features" = "Features";
+"about.feature.management" = "Event Management";
+"about.feature.management.desc" = "Add, edit, and delete important days";
+"about.feature.reminder" = "Smart Reminders";
+"about.feature.reminder.desc" = "Custom reminder times, never miss important moments";
+"about.feature.category" = "Category Management";
+"about.feature.category.desc" = "Multiple categories for organized events";
+"about.feature.search" = "Quick Search";
+"about.feature.search.desc" = "Quickly find the events you're looking for";
+"about.compatibility" = "Compatible with iOS 15+";
+"about.copyright" = "© 2025 DaysMatter";
+"about.description" = "Record your important moments";
+
+// MARK: - Language
+"language.system" = "System";
+"language.restart.title" = "Language Changed";
+"language.restart.message" = "Language settings have been changed. Please restart the app for changes to take effect.";
+
+// MARK: - Widget
+"widget.title" = "Days Matter";
+"widget.description" = "View your important day countdowns on the home screen";
+"widget.no.events" = "No events";
+"widget.add.events" = "Add your important days in the app";
